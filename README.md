@@ -48,7 +48,7 @@ npm run deploy
 ```
 (Paste your Atlas string for `MONGODB_URI`; type any long random text for `JWT_SECRET`.)
 
-The terminal prints your link, for example **https://science-college-quetta.vercel.app** 🎉
+The terminal prints your link, for example **https://science-college-quetta-nine.vercel.app/** 🎉
 
 **Step 4 — Open it.** On the first visit the empty database fills itself with the demo data (students, courses, attendance, results…), so you can log in straight away with `salman@scq.edu.pk / student123` or `zain@scq.edu.pk / teacher123`. You don't need to run the seed for the live site.
 
