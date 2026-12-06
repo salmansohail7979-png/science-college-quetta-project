@@ -2,7 +2,7 @@
 
 A full-stack college website built with **Node.js, Express, MongoDB, MongoDB Compass and Postman**, ready to deploy on **Vercel**.
 
-**Designed & developed by Salman Sohail & Zain.**
+**Designed & developed by Salman Sohail **
 
 ---
 
